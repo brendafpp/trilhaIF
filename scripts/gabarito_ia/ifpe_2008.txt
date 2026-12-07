@@ -1,0 +1,30 @@
+1|D|A citação compara o fogo tolerado à violência: o ponto comum é a tolerância.
+2|E?|As cruzes denunciam a violência diante do silêncio de autoridades e de parte da população.
+3|D|"Vaticínio" é profecia: o fogo tolerado já não pode ser apagado.
+4|A|Há explicações, personificação, intertexto e argumento de autoridade, mas não repetição de expressões.
+5|A|"Sem adornos e nomes" explica "cruzes"; "denunciavam" dá voz a um sujeito que é coisa.
+6|B|Em "lembrar-se de" o verbo é transitivo indireto.
+7|C|II, III e IV estão corretas; "dramática" é predicativo e "quando tolerado" indica tempo/condição.
+8|A|Imagem e trocadilho com o discurso ecológico reforçam o apelo pela criança (I, II e IV).
+9|E|A campanha sugere que a defesa da natureza tem mais eco que a das crianças de rua.
+10|C|O autor denuncia o projeto Brasil 500 da Globo como ilusão e propaganda enganosa.
+11|B|A mensagem foi publicada na Folha e chega ao leitor do jornal.
+12|C?|"Nos... a todos" é objeto direto pleonástico, não indireto.
+13|D?|O "trabalho" de desbastar o cativeiro corresponde à herança negativa nunca superada.
+14|A|"Permaneceram" concorda com o sujeito composto "a construção... e a própria consciência".
+15|D|"Todos" retoma o "nós" implícito, os brasileiros.
+16|A|30 min = 1800 s; 1800 ÷ 75 = 24 voltas.
+17|E|Cabem 500 − 230 = 270 kg de tijolos por viagem; 1500 − 5×270 = 150 kg.
+18|B|43,2 m² − 2,64 − 1,5 = 39,06 m², logo 40 caixas.
+19|E|13 votos são 13/36 dos participantes: 36 participaram; 4 não.
+20|A|16 mesas de 4 e 8 de 6: 64 + 48 = 112.
+21|D|(3x−1)(x−1) / [(x−1)(x+1)] = (3x−1)/(x+1).
+22|E|Os números são 9 e 5: 1/9 + 1/5 = 14/45.
+23|A|3 diagonais de 2ℓ e 6 de ℓ√3: 6ℓ(1+√3).
+24|B|Sobram 5/12 do salário = 2000, logo 4800.
+25|D|A expressão é (x+z)(y+t) = 3 × 21 = 63.
+26|C|Partes proporcionais a 4, 3 e 2: a maior é 32.
+27|A|Só voleibol = 50 − 24 − 12 = 14.
+28|E|425 ÷ 0,125 = 3400.
+29|D|O termo correto é −12x³y; para sair de +6x³y soma-se −18x³y.
+30|E|5 peças por costureira por dia × 16 × 12 = 960.

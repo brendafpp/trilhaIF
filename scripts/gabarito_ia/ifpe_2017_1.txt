@@ -1,0 +1,30 @@
+1|B|O texto ensina um passo a passo: tem caráter injuntivo.
+2|D|"Roubo" e "furto" vêm de roubar e furtar: derivação regressiva.
+3|C|Apenas II e III estão corretas.
+4|D|Como no texto, a tecnologia afasta quem está perto.
+5|B|A resposta do menino denuncia a falta de ética na sociedade.
+6|A|Verbo na 3ª pessoa do plural sem agente identificado: sujeito indeterminado.
+7|E|"Minha escola" pode ser a escola formal ou a escola da vida.
+8|B|A escola formal é sofrimento; a vida fora dela, saudade.
+9|E|I, II e IV descrevem a terceira estrofe.
+10|A|I, II e IV; não há registro formal nem preconceito.
+11|C|LED gasta 15 e fluorescente 25: economia de 10/25 = 40%.
+12|D|3600/(n − 8) − 3600/n = 75, n = 24.
+13|E|Horta 4 m², círculos 3 m²: 25% sem água.
+14|B|A média é 4,75; 11 alunos fizeram 5 ou mais.
+15|D|Juntos tinham 7900; Carlos, 3700.
+16|A|4 × 100/80 = 5 m/s.
+17|E|45,33 − 42,74 = 2,59 m = 0,0259 hm.
+18|E|240 operários-mês em 4 meses = 60; são 20 a mais.
+19|C|Partes 16 : 3 : 4; Carlos fica com 4 × 5 = 20.
+20|B|C(8,2) = 28 telefones.
+21|A|Vírus são parasitas intracelulares obrigatórios.
+22|D|As cinco afirmações são aceitas como corretas.
+23|D|Células musculares contêm actina e miosina.
+24|A|A falta de colágeno afeta articulações e ossos.
+25|C|JK estimulou a indústria e as multinacionais.
+26|B|Os EUA entraram após Pearl Harbor.
+27|E|É o neoliberalismo.
+28|C|Jerusalém é sagrada para judeus, cristãos e muçulmanos.
+29|A|O muro mostra as contradições da sociedade de classes no espaço urbano.
+30|D|Poluição, contaminação da água e desmatamento são ações humanas.

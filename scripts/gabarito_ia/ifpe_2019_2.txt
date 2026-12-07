@@ -1,0 +1,30 @@
+1|E|É uma resenha que apresenta a obra e convida à leitura.
+2|A|"Isso" retoma a enumeração anterior.
+3|B|"Não parou por aí" é expressão coloquial.
+4|C|O contrário de "camuflada" é "revelada".
+5|E|"Mas" indica oposição e "e", adição.
+6|E|I, III e V.
+7|C|A letra descreve o vilarejo.
+8|D|II, III e IV; a linguagem é poética, não denotativa.
+9|A|São predicativos do sujeito "vida".
+10|D|I, IV e V.
+11|A|4n + 1 = 5(n − 4) + 3, n = 18: 73 bombons.
+12|B|80 × 1,2 × 0,9 = 86,40.
+13|A|Os 560 são 7/40 do total: 3.200.
+14|C|140,4 milhões ÷ 108 × 42 = 54,6 milhões.
+15|C|Cada losango tem 8√3; três somam 24√3.
+16|D|(10 + 18 + 32 + 51) ÷ 15 = 7,40.
+17|E|1,10 ÷ sen 32° = 2,075 m.
+18|D|Ângulo inscrito em arco de 72° mede 36°.
+19|E|Decágono tem 10 × 7 ÷ 2 = 35 diagonais.
+20|B|1500 L ÷ 20 = 75.
+21|A|A organela que entrega ATP é a mitocôndria.
+22|A|São os neurotransmissores.
+23|D|Plaquetas muito baixas prejudicam a coagulação.
+24|C|Mais hemoglobina leva mais oxigênio aos músculos.
+25|C|Para Irwin, algo sem importância; para Gandhi, luta contra o monopólio inglês.
+26|E|A dívida externa cresceu e Médici governou de forma autoritária.
+27|E|O programa ficou conhecido como "Guerra nas Estrelas".
+28|D|A base da pirâmide estreita e o topo se alarga.
+29|B?|I, II e V (o percentual de importação citado em V não bate bem com o gráfico).
+30|B|I, III e V.

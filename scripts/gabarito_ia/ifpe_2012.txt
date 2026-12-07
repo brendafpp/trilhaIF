@@ -1,0 +1,15 @@
+16|E|Cada pacote vale R$ 20.000; um milhão dá 50 pacotes.
+17|A|(32×2,50 + 13×2,00 + 5×1,40) ÷ 50 = 2,26.
+18|E|65 × 200.000 cm = 130 km.
+19|D|121 − 7×11 = 44.
+20|A|32 + 17 − 8 = 41.
+21|E|Queda de 0,19 sobre 1,90 = 10%.
+22|E|O ângulo entre u e s é 180 − 120 − 20 = 40°; x é o suplemento, 140°.
+23|C?|Pela área, 18.200 cm² ÷ 91 cm² = 200 notas (o encaixe perfeito é discutível).
+24|A|Resolvendo o sistema: caneta 1,50 e marca-texto 4,00.
+25|D|2 × 3,14 × 0,30 = 1,88 m.
+26|C|24 × 3 (costureiras) × 10/8 (horas) = 90.
+27|B|5 × 28,8 ÷ 4 + 7 = 43.
+28|D|900 ÷ 7 = 128 semanas completas.
+29|C|Partes inversas à idade: a mais nova recebe mais.
+30|C|10 ÷ sen 30° = 20 m.

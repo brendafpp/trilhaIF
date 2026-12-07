@@ -1,0 +1,30 @@
+1|B|O poema critica a desigualdade que separa ricos e pobres.
+2|C|A linguagem traz marcas regionais e distantes da norma culta, próprias do sertanejo.
+3|E?|"Penoso" equivale a doloroso.
+4|B|No primeiro par a vírgula separa itens de uma enumeração.
+5|E|Porém: oposição; e: adição; proque: explicação; nem: adição.
+6|E|I, II e V estão corretas.
+7|D|Linguagem conotativa e estrutura em versos: é um poema.
+8|A|"São como" marca uma comparação.
+9|D|O pronome retoma "palavras".
+10|C|I, III e IV; "assistir" (socorrer) pede objeto direto e "anexar" pede "a".
+11|A|16 × 50.000 = 800.000.
+12|B|800.000 é 80% de 1.000.000; sobraram 200.000 lugares.
+13|A|Falta 1/3 do preparo; 1/3 de 15 min = 5 min.
+14|A|90% de 23.600 = 21.240.
+15|B|Resolvendo o sistema, o sanduíche custa R$ 3.
+16|D|x − 5 + 6 − 7 + 3 = 9, x = 12.
+17|B|150 min = 13×11 + 7; faltam 4 min.
+18|E|Retângulo 3×4 = 12 mais um círculo de raio 2 = 12: total 24.
+19|E|São 300 min para 12 pacientes; em 240 min, 20 min cada.
+20|B|Diagonal 10√2 mais aresta 10.
+21|B|O amido começa a ser digerido na boca e segue no intestino delgado.
+22|A|Sapo (cordado), caracol (molusco), escorpião e formiga (artrópodes).
+23|D|O monóxido de carbono liga-se à hemoglobina.
+24|A|Glândula endócrina lança hormônios direto no sangue, sem canais.
+25|C|A anexação da Áustria em 1938 foi tolerada pela política de apaziguamento.
+26|A|O plebiscito de 1993 manteve a república presidencialista.
+27|D|1930 encerra a hegemonia cafeeira e inicia a substituição de importações.
+28|D|O globo não mostra os problemas reais, e reduzir o mapa não os reduz (I e IV).
+29|B|O efeito estufa é natural; seu agravamento causa o aquecimento global.
+30|E|Casas no alto de encosta com sinais de deslizamento: área de risco.

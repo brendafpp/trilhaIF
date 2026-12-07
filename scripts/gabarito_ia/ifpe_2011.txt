@@ -1,0 +1,30 @@
+1|C|Jornal de grande circulação e registro comum: o texto fala ao público em geral.
+2|E?|É um artigo de opinião sobre tema polêmico, com trechos narrativos sobre fatos reais (II e IV).
+3|B|O autor apoia o Acordo para acabar com a duplicidade que traz prejuízos.
+4|A|O autor diz que as diferenças não atrapalham a compreensão; esse não é um argumento dele.
+5|C|Derivação sufixal: brasil + -ano + -izar + -ção.
+6|B|Incongruências = incoerências; esdrúxula = estranha; emblemático = exemplar.
+7|D|A pergunta é direta, e não indireta.
+8|C|"Portanto" introduz a conclusão/consequência dos custos apresentados.
+9|D|"Embora" concede, "afinal" justifica e a oração com "que" restringe.
+10|A|"Brincadeira" é ironia; línguas que "lutam" é personificação.
+11|D|Em "o mais ... possível" a expressão pode ficar invariável.
+12|E?|"Pretexto" desqualifica as razões apresentadas por Portugal.
+13|C|Charge usa texto e imagem e trata de fato noticiado (I e IV).
+14|D|O assunto (referente) é a política e o acordo ortográfico.
+15|A|O humor do Texto 2 está no pouco valor dado à própria ética.
+16|C|17 × 15 + 16 = 271.
+17|D|Ficam 4/5 de 1520 = 1216.
+18|D|[3 + 10 − 2] + (32 ÷ 8) = 11 + 4 = 15.
+19|D|120 × 45 kg = 5,4 t; mais 2,8 t = 8,2 t.
+20|E|(16 + 20 + 4x)/10 ≥ 7, então x ≥ 8,5.
+21|B|8 é múltiplo de 4.
+22|C|Área 3 × 1,8² = 9,72 m², cerca de 10 sacos.
+23|D|O dólar passou de 1,62 para 1,72: cerca de 6,2%.
+24|E|Área 36 + 3 + 3,2 = 42,2 m²; 42,2 ÷ 1,8 = 23,4, logo 24 caixas.
+25|C|Semelhança: h/5 = 1,2/1, h = 6 m.
+26|E|Comprimento da roda 2,16 m; 4320 ÷ 2,16 = 2000.
+27|A|Metade do tempo exige 12 faxineiros: 6 a mais.
+28|B|Resolvendo o sistema: Letícia 36, Joana 43, Leonardo 55.
+29|C|37: soma 10 e 73 − 37 = 36.
+30|B|270 meninas para 330 meninos = 9/11.

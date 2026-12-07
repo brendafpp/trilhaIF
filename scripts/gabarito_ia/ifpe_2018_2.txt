@@ -1,0 +1,30 @@
+1|D|O texto informa sobre a falta de alimentos na Venezuela.
+2|B|Notícia usa linguagem denotativa.
+3|C|III e IV estão corretas.
+4|E|"Deterioração" da qualidade equivale a declínio.
+5|A|"Indicam" concorda com "os resultados".
+6|B|Para uma das crianças, "jejum" é a fome de todo dia.
+7|E|I, III e IV estão corretas.
+8|D|II e V; o texto é um poema em linguagem popular.
+9|C|Exalta o Nordeste, o Ceará e seu povo.
+10|C|"Brasileiro" e "fechadura" vêm de derivação sufixal.
+11|A|4(3x − y) = 3(x + y), então x/y = 7/9.
+12|D|0,6P = 1,2C, logo P = 2C: lucro de 100%.
+13|E|12 equipes-hora por km; 288 ÷ 48 = 6 dias.
+14|B|4200 = 2³·3·5²·7; N = 42, soma 6.
+15|A|(3/4)³ do total = 54, total = 128.
+16|C|18 × 32 = 576.
+17|D|Alturas 16 m e 6 m: x = 10 m = 100 dm.
+18|B|Com sen 30°: EC = 24 e EB = 8, BC = 32.
+19|E|Base 4, altura 4√2: área 8√2.
+20|A|180.000.000 mm³ ÷ 250 = 720.000.
+21|D|Núcleos se refazendo e célula se dividindo: telófase da mitose.
+22|E|Tem flores e frutos (angiosperma); a parte feminina é o gineceu.
+23|B|I, IV e V: mesmo gênero Solanum, espécies diferentes.
+24|C|Fibras elásticas, macrófagos e fibroblastos são do tecido conjuntivo.
+25|D|O sonho revolucionário da canção se passa na Ditadura Civil-Militar.
+26|A|Mostra que as violações eram conhecidas pela cúpula, mesmo na abertura.
+27|B|Foi um movimento contracultural contra o autoritarismo.
+28|E|Com mais gente e mais consumo, há risco de faltar água.
+29|D|Granizo se forma em nuvens cumulonimbus.
+30|C|I, II e V.
