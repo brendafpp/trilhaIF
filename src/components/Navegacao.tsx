@@ -16,7 +16,7 @@ export function Navegacao({ itens, nome }: { itens: [string, string][]; nome: st
           <button className="cursor-pointer font-semibold text-areia hover:underline">Sair</button>
         </form>
       </div>
-      <nav className="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-2 pb-2">
+      <nav className="mx-auto flex max-w-6xl flex-wrap gap-1 px-2 pb-2">
         {itens.map(([href, rotulo]) => {
           // o item mais específico vence (ex.: /responsavel e /responsavel/gabaritos)
           const combina = (h: string) => caminho === h || caminho.startsWith(`${h}/`);
@@ -26,7 +26,7 @@ export function Navegacao({ itens, nome }: { itens: [string, string][]; nome: st
               key={href}
               href={href}
               aria-current={ativo ? "page" : undefined}
-              className={`shrink-0 rounded-lg px-3 py-2 text-sm font-semibold ${
+              className={`rounded-lg px-2.5 py-1.5 text-sm sm:px-3 sm:py-2 font-semibold ${
                 ativo ? "bg-creme text-navy" : "text-creme/80 hover:bg-white/10"
               }`}
             >
